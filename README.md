@@ -1,7 +1,13 @@
 # Exact k-MinSumRadius by recursive splitting: implementation and experiments
 
-This archive contains the implementation and the experiments of the section
-"Practical Implementation" and its appendix "Details of the Experiments":
+This repository contains the implementation and the experiments of the section
+"Practical Implementation" and its appendix "Details of the Experiments" of the paper
+
+> Guilherme D. da Fonseca and Yan Gerard.
+> [Faster Sum-of-Radii Clustering with Few Balls](https://arxiv.org/abs/2612.01186).
+> arXiv:2612.01186, 2026.
+
+It contains:
 
 - `kmsr.cpp`: the solver in the plane;
 - `kmsr3d.cpp`: the solver in R^3;
@@ -9,6 +15,22 @@ This archive contains the implementation and the experiments of the section
 - the instance generators and the benchmark runner;
 - the scripts that turn the measurements into the paper's tables and figures;
 - the measured data (`bench/data/*.csv`).
+
+## Citing
+
+If you use this code, please cite the paper:
+
+```bibtex
+@misc{dafonseca2026fastersumofradiiclusteringballs,
+  title         = {Faster Sum-of-Radii Clustering with Few Balls},
+  author        = {Guilherme D. da Fonseca and Yan Gerard},
+  year          = {2026},
+  eprint        = {2612.01186},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CG},
+  url           = {https://arxiv.org/abs/2612.01186},
+}
+```
 
 ## Requirements
 
