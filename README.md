@@ -21,7 +21,7 @@ It contains:
 If you use this code, please cite the paper:
 
 ```bibtex
-@misc{daFonsecaG26,
+@misc{minsumradius26,
   title         = {Faster Sum-of-Radii Clustering with Few Balls},
   author        = {Guilherme D. da Fonseca and Yan Gerard},
   year          = {2026},
